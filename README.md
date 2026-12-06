@@ -27,3 +27,9 @@ Node.js 語法、前端 JavaScript 語法、首頁與健康端點、十名 API �
 
 ## 免費公開測試部署
 將本資料夾內全部檔案（包含 public 資料夾）上傳至 GitHub repository，於 Render 建立 Web Service 並連接該 repository。Runtime Node、Build Command `npm install --ignore-scripts`、Start Command `node server.js`、Instance Type Free、Health Check `/health`。部署成功後分享實際 onrender.com 網址。免費額度及休眠限制請見 https://render.com/docs/free；避免啟用付費資源。原始站位圖由使用者提供，公開前請確認分享權利。尚未做公開負載測試。
+
+## V9.3 流暢版
+- 本地預測、遠端插值及時間軸平滑；伺服器仍負責判定。
+- 定期同步由 50ms 改為 100ms，輸入變動時額外同步。
+- 預設流暢畫質，可切換完整畫質。
+- GitHub 更新 public/index.html、server.js、package.json 後重新部署。
