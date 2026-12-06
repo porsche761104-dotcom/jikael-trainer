@@ -1,0 +1,1 @@
+{"name":"jikael-v9","version":"0.1.2","private":true,"scripts":{"start":"node server.js"},"engines":{"node":">=20"}}
