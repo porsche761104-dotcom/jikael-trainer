@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: jikael-v9
+    name: jikael-trainer
     runtime: node
     plan: free
     buildCommand: npm install --ignore-scripts
